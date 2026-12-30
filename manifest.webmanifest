@@ -1,0 +1,19 @@
+{
+  "name": "NIGHTSHIFT",
+  "short_name": "NIGHTSHIFT",
+  "description": "A phone-friendly 3D street racing game.",
+  "start_url": "./NIGHTSHIFT.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
